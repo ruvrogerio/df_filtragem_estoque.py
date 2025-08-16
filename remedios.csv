@@ -1,0 +1,358 @@
+nome,apresentacao,categoria,composicao,miligramagem,tipo,prateleira
+aceratum,gotas,removedor de cerume,peróxido de carbamida,100mg/ml,similar,b1
+ aciclovir,creme,antiviral herpes,aciclovir,50mg/ml,generico,b1
+aciclovir,cp,antiviral herpes,aciclovir,200mg,generico,b1
+hervirax,cp,antiviral herpes,aciclovir,200mg,similar,b1
+albendazol,cp,antivermifugo,albendazol,400mg,generico,b1
+ albel,gotas,antivermifugo,albendazol,40mg/ml,similar,b1
+albendazol,cp,antivermifugo,albendazol,400mg,generico,b1
+albendazol,gotas,antivermifugo,albendazol,40mg/ml,generico,b1
+albel,cp,antivermifugo,albendazol,400mg,similar,b1
+besilato de anlodipino,cp,anti_hipertensivo,anlodipino,5mg,generico,b1
+besilapin,cp,anti_hipertensivo,anlodipino,10mg,similar,b1
+alopurinol,cp,anti_gotoso,alopurinol,300mg,generico,b1
+atenolol,cp,anti_hipertensivo,atenolol,25mg,generico,b1
+atenolol,cp,anti_hipertensivo,atenolol,50mg,generico,b1
+dicloridrato de betaistina,cp,labirintite ,betaistina,16mg,generico,b1
+dicloridrato de betaistina,cp,labirintite ,betaistina,24mg,generico,b1
+bromoprida,gotas,nausea_vomito,bromoprida,4mg/ml,generico,b1
+digestil,gotas,nausea_vomito,bromoprida,4mg/ml,similar,b1
+bromoprida,cp,nausea_vomito,bromoprida,10mg,generico,b1
+budesonida,spray nasal,renite,budesonida,32mcg,generico,b2
+budesonida,spray nasal,renite,budesonida,64mcg,generico,b2
+captopril,cp,anti_hipertensivo,captopril,50mg,generico,b2
+carvedilol,cp,anti_hipertensivo,carvedilol,"3,125mg",generico,b2
+cetoconazol,shampoo,anti_caspa,cetoconazol,-,similar,b2
+trifelen,shampoo,anti_caspa,selenio,-,similar,b2
+cetoprofeno,cp,anti_inflamatorio,cetoprofeno,150mg,generico,b2
+cetoprofeno,gotas,anti_inflamatorio,cetoprofeno,20mg/ml,generico,b2
+cetofenid gotas,gotas,anti_inflamatorio,cetoprofeno,20mg/ml,similar,b2
+cloridrato de ciclobenzaprina,cp,dor_muscular,ciclobenzaprina,5mg,generico,b2
+cloridrato de ciclobenzaprina,cp,dor_muscular,ciclobenzaprina,10mg,generico,b2
+benziflex lis,cp,dor_muscular,lisina + ciclobenzaprina,125mg + 5mg,similar,b2
+ciclopirox olamina,gotas,anti_micotico,ciclopirox olamina,10mg/ml,generico,b3
+cinarizina,cp,labirintite ,cinarizina,75mg,generico,b3
+cinarizina,cp,labirintite ,cinarizina,25mg,generico,b3
+propionato de clobetasol,pomada,psoriase,clobetasol,"0,5mg/g",generico,b3
+propionato de clobetasol,creme,psoriase,clobetasol,"0,5mg/g",generico,b3
+clotrimazol,pomada,anti_micotico,clotrimazol,10mg/g,generico,b3
+clotrimazol + acetato de dexametasona,creme,anti_micotico,clotrimazol + dexametasona,"10mg/g + 0,4mg/g",generico,b3
+colchicina,cp,anti_gotoso,colchicina,"0,5mg",generico,b3
+desonida,creme,dermatite_atopica,desonida,"0,05%",generico,b3
+acetato de dexametasona,creme,anti_alergico,dexametasona,1mg/g,generico,b3
+cetadex,creme,anti_alergico,dexametasona,1mg/g,similar,b3
+dexametasona,cp,anti_alergico,dexametasona,4mg,generico,b3
+dexason,cp,anti_alergico,dexametasona,4mg,similar,b3
+dexametasona,xarope,anti_alergico,dexametasona,"0,5mg/5ml",generico,b3
+diclofenaco dietilamonio,gel,dor_muscular,diclofenaco,"11,6mg/g",generico,b3
+nistatina,creme,candidiase,nistatina,100.000UI/4g,generico,b8
+clotrimazol,creme,candidiase,clotrimazol,10mg/g,generico,b8
+nitrato de miconazol,creme,candidiase,miconazol,20mg/g,generico,b8
+gino-colon,creme,candidiase,tinidazol + miconazol,30mg/g + 20mg/g,similar,b8
+tinidazol + nitrato de miconazol,creme,candidiase,tinidazol + miconazol,30mg/g + 20mg/g,generico,b8
+tioconazol + tinidazol,creme,candidiase,tioconazol + tinidazol,20mg/g + 30mg/g,generico,b8
+nitrato de fenticonazol,creme,candidiase,fenticonazol,"0,02g/g",generico,b8
+cystex,cp,infeccao_urinaria,- ,-,similar,b8
+pyridium,cp,infeccao_urinaria,fenazopiridina,100mg,original,b8
+pyridium,cp,infeccao_urinaria,fenazopiridina,200mg,original,b8
+maxalgina,cp,febre/dor,dipirona,1g,similar,c1
+dipirona monoidratada,cp,febre/dor,dipirona,1g,generico,c1
+dipirona monoidratada,cp,febre/dor,dipirona,500mg,generico,c1
+dipirona monoidratada,xarope,febre/dor,dipirona,50mg/ml,generico,c1
+dipirona monoidratada,gel,febre/dor,dipirona,500mg/ml,generico,c1
+dipirona monoidratada,gel,febre/dor,dipirona,500mg/ml,similar,c1
+domperidona,cp,estomago,domperidona,10mg,generico,c1
+domperidona,xarope,estomago,domperidona,1mg/ml,generico,c1
+doxaprost,cp,prostata,doxazosina,4mg,similar,c1
+maleato de enalapril,cp,anti_hipertensivo,enalapril,10mg,generico,c2
+maleato de enalapril,cp,anti_hipertensivo,enalapril,20mg,generico,c2
+espironolactona,cp,anti_hipertensivo,espironolactona,25mg,generico,c2
+espironolactona,cp,anti_hipertensivo,espironolactona,50mg,generico,c2
+flucanil,cp,candidiase,fluconazol,150mg,similar,c2
+fluconazol,cp,candidiase,fluconazol,150mg,generico,c2
+furosemida,cp,anti_hipertensivo,furosemida,40mg,generico,c2
+diuremida,cp,anti_hipertensivo,furosemida,40mg,similar,c2
+glibenclamida,cp,diabetes,glibenclamida,5mg,generico,c2
+glibenclamida,cp,diabetes,glibenclamida,5mg,similar,c2
+gliclazida,cp,diabetes,gliclazida,30mg,generico,c2
+hidroclorotiazida,cp,anti_hipertensivo,hidroclorotiazida,25mg,generico,c2
+hidroclorotiazida,cp,anti_hipertensivo,hidroclorotiazida,50mg,generico,c2
+hidroxido de aluminio,xarope,azia,hidroxido de aluminio,"6,00%",similar,c3
+acetato de hidrocortisona,creme,anti_alergico,hidrocortisona,10mg/g,generico,c3
+indapamida,cp,anti_hipertensivo,indapamida,"1,5mg",generico,c3
+ipravent,gel,expectorante,ipratropio,"0,25mg/ml",similar,c3
+brometo de ipratropio,gel,expectorante,ipratropio,"0,25mg/ml",generico,c3
+mononitrato de isossorbida,cp,anti_hipertensivo,isossorbida,40mg,generico,c3
+ivermectina,cp,piolho,ivermectina,6mg,generico,c3
+traxonol,cp,anti_micotico,itraconazol,100mg,similar,c3
+levotiroxina sodica,cp,tireoide,levotiroxina,50mcg,generico,c3
+levotiroxina sodica,cp,tireoide,levotiroxina,75mcg,generico,c3
+levotiroxina sodica,cp,tireoide,levotiroxina,88mcg,generico,c3
+levotiroxina sodica,cp,tireoide,levotiroxina,100mcg,generico,c3
+losartana potassica,cp,anti_hipertensivo,losartana,50mg,generico,c3
+meloxicam,cp,anti_inflamatorio,meloxicam,15mg,generico,c4
+artritec,cp,anti_inflamatorio,meloxicam,15mg,similar,c4
+acido mefenamico,cp,colica_menstrual,acido mefenamico,500mg,generico,c4
+cloridrato de metformina,cp,diabetes,metformina,850mg,generico,c4
+nitrato de miconazol,creme,micose/pele,miconazol,20mg/g,generico,c4
+allovita,gotas,crescimento_pelo,minoxidil,50mg/ml,similar,c4
+furoato de mometasona,creme,dermatite_atopica,mometasona,1mg/g,generico,c4
+furoato de mometasona,pomada,dermatite_atopica,mometasona,1mg/g,generico,c4
+naxotec,cp,anti_inflamatorio,naproxeno,500mg,similar,c4
+cloridrato de naratriptana,cp,enxaqueca,naratriptana,"2,5mg",generico,c4
+micostalab,xarope,sapinho de boca,nistatina,100.000UI/ml,similar,c4
+nistatina,xarope,sapinho de boca,nistatina,100.000UI/ml,generico,c4
+nistatina + oxido de zinco,pomada,assadura,nistatina + zinco,100.000UI/ml + 200mg/g,generico,c4
+sulfato de neomicina + bacitracina zincica,pomada,ferimento,neomicina,5mg/g + 250UI/g,generico,c5
+nitazoxanida,cp,antivermifugo,nitazoxanida,500mg,generico,c5
+nitazoxanida,xarope,antivermifugo,nitazoxanida,20mg/ml,generico,c5
+olmesartana medoxomila + hidroclorotiazida,cp,anti_hipertensivo,olmesartana + hct,"20mg + 12,5mg",generico,c5
+olmesartana medoxomila + hidroclorotiazida,cp,anti_hipertensivo,olmesartana + hct,40mg + 10mg,generico,c5
+pantoprazol sodico sesqui-hidratado,cp,dor_estomacal,pantoprazol,40mg,generico,c5
+pantoprazol sodico sesqui-hidratado,cp,dor_estomacal,pantoprazol,20mg,generico,c5
+tylemax,gotas,febre/dor,paracetamol,200mg/ml,similar,c5
+abidor,gotas,febre/dor,paracetamol,200mg/ml,similar,c5
+paracetamol,gotas,febre/dor,paracetamol,200mg/ml,generico,c5
+paracetamol + cloridrato de pseudoefedrina,cp,sinusite,paracetamol + pseudoefedrina,500mg + 30mg,generico,c5
+paracetamol bebe,xarope,febre/dor,paracetamol,100mg/ml,generico,c6
+tyflen crianca,xarope,febre/dor,paracetamol,32mg/ml,similar,c6
+paracetamol,cp,febre/dor,paracetamol,750mg,generico,c6
+paracetamol,cp,febre/dor,paracetamol,750mg,similar,c6
+paracetamol,cp,febre/dor,paracetamol,500mg,similar,c6
+floxicam,cp,anti_inflamatorio,piroxicam,20mg,similar,c6
+piroxicam,cp,anti_inflamatorio,piroxicam,20mg,generico,c6
+prednisona,cp,anti_inflamatorio ,prednisona,5mg,generico,c6
+prednisona,cp,anti_alergico,prednisona,5mg,generico,c6
+prednisona,cp,anti_inflamatorio ,prednisona,20mg,generico,c6
+prednisona,cp,anti_alergico,prednisona,20mg,generico,c6
+corticorten,cp,anti_alergico,prednisona,5mg,generico,c6
+corticorten,cp,anti_inflamatorio,prednisona,5mg,generico,c6
+corticorten,cp,anti_inflamatorio,prednisona,20mg,similar,c6
+corticorten,cp,anti_alergico,prednisona,20mg,similar,c6
+prednisolona,cp,anti_inflamatorio,prednisolona,5mg,generico,c6
+prednisolona,cp,anti_alergico,prednisolona,5mg,generico,c6
+prednisolona,cp,anti_inflamatorio,prednisolona,20mg,generico,c6
+prednisolona,cp,anti_alergico,prednisolona,20mg,generico,c6
+prednisolona,cp,anti_alergico,prednisolona,40mg,generico,c6
+prednisolona,cp,anti_inflamatorio,prednisolona,40mg,generico,c6
+fosfato sodico de prednisolona,xarope,anti_alergico,prednisolona,3mg/ml,generico,c7
+cloridrato de propranolol,cp,anti_hipertensivo,propranolol,40mg,generico,c7
+rosuvastatina calcica,cp,colesterol,rosuvastatina,10mg,generico,c7
+sinvastatina,cp,colesterol,sinvastatina,20mg,generico,c7
+sinvastatina,cp,colesterol,sinvastatina,40mg,generico,c7
+secnidazol,cp,parasiticida,secnidazol,1000mg,generico,c7
+secnihexal,cp,parasiticida,secnidazol,1000mg,similar,c7
+acido tranexamico,cp,hemorragia,acido tranexamico,250mg,generico,c7
+tinidazol,cp,infeccao,tinidazol,500mg,generico,c7
+oncicrem-a,pomada,afta,triancinolona,1mg/g,similar,c7
+triancinolona acetonida,pomada,afta,triancinolona,1mg/g,generico,c7
+aft rub,spray,afta,rosa rubra,-,similar,c7
+kurafta,spray,afta,rosa rubra,100mg/ml,similar,c7
+bismu-jet,gotas,afta,- ,-,similar,c7
+enxak,cp,enxaqueca,-,-,similar,c8
+doralgina,cp,dor_cabeca,-,-,similar,c8
+tandene,cp,dor_muscular,-,-,similar,c8
+flexalgin,cp,dor_muscular,-,-,similar,c8
+torsilax,cp,dor_muscular,-,-,similar,c8
+trilax,cp,dor_muscular,-,-,similar,c8
+tanderalgin,cp,dor_muscular,-,-,similar,c8
+infralax,cp,dor_muscular,-,-,similar,c8
+drotizin,xarope,anti_alergico,hidroxizina,2mg/ml,similar,d1
+dicloridrato de hidroxizina,xarope,anti_alergico,hidroxizina,2mg/ml,generico,d1
+dicloridrato de hidroxizina,cp,anti_alergico,hidroxizina,25mg,generico,d1
+allexofedrin,xarope,anti_alergico,fexofenadina,6mg/ml,similar,d1
+desrinite,cp,anti_alergico,fexofenadina,180mg,similar,d1
+allexofedrin,cp,anti_alergico,fexofenadina,180mg,similar,d1
+cloridrato de fexofenadina,cp,anti_alergico,fexofenadina,120mg,generico,d1
+histadin d,xarope,anti_alergico,loratadina + pseudoefedrina,1mg/ml + 12mg/ml,similar,d1
+loratadina + sulfato de pseudoefedrina,xarope,anti_alergico,loratadina + pseudoefedrina,1mg/ml + 12mg/ml,generico,d1
+histadin d,cp,anti_alergico,loratadina + pseudoefedrina,5mg + 120mg,similar,d1
+alergaliv,cp,anti_alergico,loratadina,10mg,similar,d1
+lorasliv,cp,anti_alergico,loratadina,10mg,similar,d1
+cloratadd,cp,anti_alergico,loratadina,10mg,similar,d1
+dicloridrato de levocetirizina,cp,anti_alergico,levocetirizina,5mg,generico,d1
+bilastina,cp,anti_alergico,bilastina,20mg,generico,d1
+flogoral,xarope,anti_inflamatorio,benzidamina,"1,5mg/ml",similar,d2
+desloratadina,xarope,anti_alergico,desloratadina,"0,5mg/ml",generico,d2
+loratadina,xarope,anti_alergico,loratadina,1mg/ml,generico,d2
+loritil,xarope,anti_alergico,loratadina,1mg/ml,similar,d2
+celerg,xarope,anti_alergico,dexclorfeniramina + betametasona,"0,4mg/ml + 0,05mg/ml",similar,d2
+celetil,xarope,anti_alergico,dexclorfeniramina + betametasona,"0,4mg/ml + 0,05mg/ml",similar,d2
+celergin,xarope,anti_alergico,dexclorfeniramina + betametasona,"0,4mg/ml + 0,05mg/ml",similar,d2
+maleato de dexclorfeniramina + betametasona,xarope,anti_alergico,dexclorfeniramina + betametasona,"0,4mg/ml + 0,05mg/ml",generico,d2
+celerg,cp,anti_alergico,dexclorfeniramina + betametasona,"0,25mg + 2mg",similar,d2
+hystin,cp,anti_alergico,dexclorfeniramina,2mg,similar,d2
+histamin,cp,anti_alergico,dexclorfeniramina,2mg,similar,d2
+maleato de dexclorfeniramina,cp,anti_alergico,dexclorfeniramina,2mg,generico,d2
+hystin,xarope,anti_alergico,dexclorfeniramina,"0,4mg/ml",similar,d2
+histamin,xarope,anti_alergico,dexclorfeniramina,"0,4mg/ml",similar,d2
+ciflogex,pastilha,dor_garganta,benzidamina,3mg,similar,d3
+laringex,pastilha,dor_garganta,cetilpiridinio,"1,34mg",similar,d3
+neopiridin,pastilha,dor_garganta,benzocaina + cetilpiridinio,"10mg + 1,466mg",similar,d3
+gargotricin,pastilha,dor_garganta,gengibre + curcuma + propolis,-,similar,d3
+gripalce,cp,anti_gripal,-,-,similar,d3
+perfenol,cp,anti_gripal,-,-,similar,d3
+biogripe,cp,anti_gripal,-,-,similar,d3
+gripinew,cp,anti_gripal,-,-,similar,d3
+neolefrin noite,cp,anti_gripal,-,-,similar,d3
+neolefrin dia,cp,anti_gripal,-,-,similar,d3
+neolefrin,xarope,anti_gripal,-,-,similar,d3
+nasaliv,xarope,anti_gripal,-,-,similar,d3
+acebrofilina adulto,xarope,expectorante,acebrofilina,50mg/5ml,generico,d4
+acebrofilina crianca,xarope,expectorante,acebrofilina,25mg/5ml,generico,d4
+carbocisteina,xarope,expectorante,carbocisteina,100mg/5ml,generico,d4
+pulmovic,xarope,expectorante,guaifenesina,200mg/15ml,similar,d4
+cloridrato de ambroxol,xarope,expectorante,ambroxol,15mg/5ml,generico,d4
+cloridrato de ambroxol,xarope,expectorante,ambroxol,30mg/5ml,generico,d4
+expectamin,xarope,tosse_seca/catarro,-,-,similar,d4
+expec,xarope,tosse_seca/catarro,-,-,similar,d4
+clope,xarope,tosse_seca,cloperastina,"3,54mg/ml",similar,d4
+hytos,gotas,tosse_seca,clobutinol + doxilamina,48mg/ml + 9mg/ml,similar,d4
+victoss,xarope,tosse_catarro,-,-,similar,d4
+melagriao,xarope,tosse_catarro,-,-,similar,d4
+guacoflus,xarope,expectorante,guaco,"0,1ml/ml",similar,d4
+aremaz,xarope,expectorante,extrato seco,7mg/ml,similar,d4
+acetilcisteina,xarope,expectorante,acetilcisteina,20mg/ml,generico,d5
+acetilcisteina,xarope,expectorante,acetilcisteina,40mg/ml,generico,d5
+fluive,xarope,expectorante,acetilcisteina,40mg/ml,similar,d5
+fluiteina,xarope,expectorante,acetilcisteina,40mg/ml,similar,d5
+flucetil,sache,expectorante,acetilcisteina,600mg,similar,d5
+cisteil imuno C,xarope,expectorante,acetilcisteina + vitamina C,600mg,similar,d5
+flucetil,cp,expectorante,acetilcisteina,600mg,similar,d5
+mirador colica,cp,colica,escopolamina + dipirona,10mg + 250mg,similar,d5
+escopen composto,cp,colica,escopolamina + dipirona,10mg + 250mg,similar,d5
+belspan composto,cp,colica,escopolamina + dipirona,10mg + 250mg,similar,d5
+bescoplex composto,gotas,colica,escopolamina + dipirona,"6,67mg/ml + 333,4mg/ml",similar,d5
+neocopan composto,gotas,colica,escopolamina + dipirona,"6,67mg/ml + 333,4mg/ml",similar,d5
+espaslit duo,cp,colica,escopolamina + paracetamol,10mg + 500mg,similar,d5
+simeticona,gotas,gases,simeticona,75mg/ml,similar,d5
+flacodin,gotas,gases,simeticona,75mg/ml,similar,d5
+simeticona,cp,gases,simeticona,40mg,similar,d5
+simeticona,cp,gases,simeticona,125mg,similar,d5
+flacodin,cp,gases,simeticona,125mg,similar,d5
+magmilk,liquido,anti_acido,hidroxido de magnesio,80mg/ml,similar,d6
+gastrol,cp,azia/digestivo,-,-,similar,d6
+gastrogel,cp,azia/digestivo,-,-,similar,d6
+gastogel fresh,xarope,azia/digestivo,-,-,similar,d6
+pepsogel,xarope,azia/digestivo,-,-,similar,d6
+stomaliv stc,xarope,azia/digestivo,-,-,similar,d6
+enterofigon,xarope,azia/digestivo,-,-,similar,d6
+camomila catarinense,xarope,digestivo,-,-,original,d6
+olina,xarope,digestivo,-,"0,18ml/ml + 4mg/ml",original,d6
+ xantinon,xarope,digestivo,-,-,original,d6
+xantinon,cp,digestivo,-,-,original,d6
+peptinon,cp,digestivo,-,-,similar,d6
+peptinon,xarope,digestivo,-,-,similar,d6
+boldolina,xarope,digestivo,-,-,similar,d6
+hepatilon,xarope,digestivo,-,-,similar,d6
+novoprazol,cp,dor_estomacal,omeprazol,20mg,similar,d7
+omeprazol,cp,dor_estomacal,omeprazol,20mg,generico,d7
+omenax,cp,dor_estomacal,omeprazol,20mg,similar,d7
+volig,cp,enjoo/vomito,ondansetrona,4mg,similar,d7
+ondavon,cp,enjoo/vomito,ondansetrona,4mg,similar,d7
+cloridrato de ondansetrona,cp,enjoo/vomito,ondansetrona,8mg,generico,d7
+ondrau,cp,enjoo/vomito,ondansetrona,8mg,similar,d7
+ondavon,cp,enjoo/vomito,ondansetrona,8mg,similar,d7
+plabel,cp,enjoo/vomito,metoclopramida,10mg,similar,d7
+plabel,xarope,enjoo/vomito,metoclopramida,4mg/ml,similar,d7
+eno,pote,digestivo,-,-,original,d7
+histamin,creme,anti_alergico,dexclorfeniramina,10mg/g,similar,d8
+dermovat,creme,anti_alergico,betametasona,1mg/g,similar,d8
+dermovat,pomada,anti_alergico,betametasona,1mg/g,similar,d8
+prometazina,creme,anti_alergico,prometazina,20mg/g,generico,d8
+promergan,creme,anti_alergico,prometazina,20mg/g,similar,d8
+emistin,creme,anti_alergico,-,-,generico,d8
+hemorroydina,pomada,hemorroida,-,-,similar,d8
+hemodase,pomada,hemorroida,-,-,similar,d8
+proctfis h,pomada,hemorroida,-,-,similar,d8
+hirudoid,pomada,hematoma,-,5mg/g,original,d8
+hirudoid,pomada,hematoma,-,3mg/g,original,d8
+topcoid,gel,hematoma,-,5mg/g,similar,d8
+dermafree,gotas,olho de peixe/calo,-,-,similar,d8
+kalonat,gotas,olho de peixe/calo,-,-,similar,d8
+pedhidrat,liquido,soro de hidratacao,-,-,similar,e1
+sorox,liquido,soro de hidratacao,-,-,similar,e1
+hidrali,liquido,soro de hidratacao,-,-,similar,e1
+rehidralin,sache,soro de hidratacao,-,-,similar,e1
+florastor,sache,diarreia,-,-,similar,e1
+Repoflor 250,sache,diarreia,-,-,similar,e1
+repoflor,sache,diarreia,-,-,similar,e1
+Repoflor 250,cp,diarreia,-,-,similar,e1
+florastor,cp,diarreia,-,-,similar,e1
+leflora,cp,diarreia,-,-,similar,e1
+cloridrato de loperamida,cp,diarreia,loperamina,2mg,generico,e1
+colact,xarope,constipacao intestinal,lactulose,667mg/ml,similar,e2
+lactulaxy,xarope,constipacao intestinal,lactulose,667mg/ml,similar,e2
+normolax,xarope,constipacao intestinal,lactulose,667mg/ml,similar,e2
+oleo mineral,xarope,constipacao intestinal,oleo mineral,"100,00%",similar,e2
+plantare,sache,regulador intestinal,plantago ovata,"3,5g",similar,e2
+cronoplex,gotas,regulador intestinal,picossulfato de sodio,"7,5mg/ml",similar,e2
+complexo almeida prado,cp,regulador intestinal,-,-,similar,e2
+glicel,supositorio,regulador intestinal,glicerol,"1,5g",similar,e2
+glicel,supositorio,regulador intestinal,glicerol,"2,5g",similar,e2
+glicel,supositorio,regulador intestinal,glicerol,"1,0g",similar,e2
+penetro,gotas,inalacao,-,-,similar,e3
+naridrin pediatrico,gotas,descongestionante nasal,-,-,similar,e3
+naridrin adulto,gotas,descongestionante nasal,-,-,similar,e3
+naridrin 12 horas,gotas,descongestionante nasal,-,-,similar,e3
+neosoro,gotas,descongestionante nasal,nafazolina,"0,5mg/ml",similar,e3
+sinurest,spray,descongestionante nasal,cloreto de sodio,9mg/ml,similar,e3
+nasojet,spray,descongestionante nasal,cloreto de sodio,"0,90%",similar,e3
+nasojet kids,aerozol,descongestionante nasal,cloreto de sodio,"0,90%",similar,e3
+neosoro fluid,sache,lavagem nasal,cloreto de sodio,"0,90%",similar,e3
+algy flanderil,cp,anti_inflamatorio,ibuprofeno,600mg,similar,e4
+ibuprofeno,cp,anti_inflamatorio,ibuprofeno,600mg,generico,e4
+ibuflex,cp,anti_inflamatorio,ibuprofeno,400mg,similar,e4
+ibuprofeno,capsula gel,anti_inflamatorio,ibuprofeno,600mg,generico,e4
+ibuprofeno,gotas,anti_inflamatorio,ibuprofeno,100mg/ml,generico,e4
+ibuprofeno,gotas,anti_inflamatorio,ibuprofeno,50mg/ml,generico,e4
+ibuvix,gotas,anti_inflamatorio,ibuprofeno,100mg/ml,similar,e4
+andriodermol,solucao,anti_micotico,acido undecilenico + associacoes,-,similar,e4
+emscort,creme,anti_micotico,ceto + beta + neo,"20mg/g + 0,64mg/g + 2,5mg/g",similar,e4
+betricort,creme,anti_micotico,ceto + beta + neo,"20mg/g + 0,64mg/g + 2,5mg/g",similar,e4
+ciclopirox olamina,creme,anti_micotico,ciclopirox olamina,10mg/g,generico,e4
+cetoconazol,creme,anti_micotico,cetoconazol,20mg/g,generico,e4
+ceto + beta + neo,creme,anti_micotico,ceto + beta + neo,"20mg/g + 0,64mg/g + 2,5mg/g",generico,e4
+cetobeta,creme,anti_micotico,ceto + beta + neo,"20mg/g + 0,5mg/g + 1,5mg/g",similar,e4
+sodix,cp,anti_inflamatorio,diclofenaco sodico,50mg,similar,e5
+belfaren,cp,anti_inflamatorio,diclofenaco sodico,50mg,similar,e5
+poltax,cp,anti_inflamatorio,diclofenaco potassico,50mg,similar,e5
+diclofenaco dispersivel,cp,anti_inflamatorio,diclofenaco,50mg,generico,e5
+fenaflan d dispersivel,cp,anti_inflamatorio,diclofenaco,50mg,similar,e5
+nimesulida dispersivel,cp,anti_inflamatorio,nimesulida,100mg,generico,e5
+butacid,cp,anti_inflamatorio,fenilbutazona calcica,200mg,similar,e5
+diclofenaco resinato,gotas,anti_inflamatorio,diclofenaco resinato,15mg/ml,generico,e5
+nisoflan,gotas,anti_inflamatorio,nimesulida,50mg/ml,similar,e5
+inflalid,cp,anti_inflamatorio,nimesulida,100mg,similar,e5
+nimesulida,gotas,anti_inflamatorio,nimesulida,50mg/ml,generico,e5
+nimesulida,cp,anti_inflamatorio,nimesulida,100mg,generico,e5
+nimesilam,cp,anti_inflamatorio,nimesulida,100mg,similar,e5
+dorilen,gotas,febre/dor,-,-,similar,e6
+dorilen,cp,febre/dor,-,-,similar,e6
+camomine,cp,denticao,vitamina C e D3,-,similar,e6
+pioletal,locao,piolho,permetrina,10mg/ml,similar,e6
+pioletal plus,locao,piolho/sarna,permetrina,50mg/ml,similar,e6
+deltametril d,locao,piolho,dimeticona,"4,00%",similar,e6
+foldan,pomada,parasiticida,tiabendazol,50mg/g,similar,e6
+castanha da india composta,cp,circulacao,-,-,similar,e7
+varisbem,cp,circulacao,castanha da india,100mg,similar,e7
+castanha da india ec,cp,circulacao,castanha da india,500mg,similar,e7
+waryz,cp,circulacao,diosmina + hesperidina,450mg + 50mg,similar,e7
+flavonid,cp,circulacao,diosmina + hesperidina,450mg + 50mg,similar,e7
+cardomarin,cp,circulacao,cardo mariano,127mg,similar,e7
+ginkocaps,cp,circulacao,ginko biloba,80mg,similar,e7
+meloxicam,injecao,anti_inflamatorio,meloxicam,"15mg/1,5ml",generico,e7
+profenid,injecao,anti_inflamatorio,cetoprofeno,100mg/2ml,similar,e7
+diclofenaco sodico,injecao,anti_inflamatorio,diclofenaco sodico,25mg/ml,generico,e7
+Dexa-citoneurin nff,injecao,anti_inflamatorio,-,-,similar,e7
+generico dexa-citoneurin,injecao,anti_inflamatorio,-,-,generico,e7
+neo cebetil complexo,injecao,vitamina,complexo B + acido ascorbico + frutose,-,similar,e8
+betaprospan,injecao,anti_inflamatorio / anti_alergico,dipro de beta + fosf dissodico de beta,5mg/ml + 2mg/ml,similar,e8
+generico betaprospan,injecao,anti_inflamatorio / anti_alergico,dipro de beta + fosf dissodico de beta,5mg/ml + 2mg/ml,generico,e8
+enantato de noretisterona + valerato de estradiol,injecao,anticoncepcional,enat de noretisterona + val de estradiol,50mg/ml + 5mg/ml,generico,e8
+neodia,cp,pilula do dia seguinte,levonorgestrel,"1,5mg",similar,e8
+citrato de sildenafila,cp,erecao,sildenafila,50mg,generico,e8
+tadalafila,cp,erecao,tadalafila,20mg,generico,e8
+betricort,pomada,anti_micotico,ceto + beta + neo,"20mg/g + 0,64mg/g + 2,5mg/g",similar,e4
+ceto + beta + neo,pomada,anti_micotico,ceto + beta + neo,"20mg/g + 0,64mg/g + 2,5mg/g",generico,e4
+cetobeta,pomada,anti_micotico,ceto + beta + neo,"20mg/g + 0,5mg/g + 1,5mg/g",similar,e4
